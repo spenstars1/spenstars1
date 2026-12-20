@@ -1,12 +1,21 @@
-# Merhaba, ben Berat 👋
+## Hi there 👋
 
-- 🎓 Yazılım Mühendisliği okuyorum
-- 🌐 İlgi alanlarım: yazılım geliştirme, Linux, açık kaynak
-- 🌱 Şu an Rust, Git ve GitHub öğreniyorum
-- 🤝 Açık kaynak projelere katkı vermeye başlıyorum
+Software developer interested in Linux, Rust and open source.
+
+### Currently
+- Learning Rust
+- Contributing to open-source projects
+
+### Tools
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ---
 
-### 🇬🇧 English
-Hi, I'm Berat, a Software Engineering student.
-I'm currently learning Rust, Git, and GitHub and starting to contribute to open source.
+<details>
+<summary>🇹🇷 Türkçe</summary>
+
+Linux, Rust ve açık kaynakla ilgilenen bir yazılım geliştiriciyim. Şu an Rust öğreniyor ve açık kaynak projelere katkı veriyorum.
+
+</details>
